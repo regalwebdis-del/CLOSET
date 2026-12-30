@@ -45,6 +45,15 @@ Open `index.html` in any modern browser, or serve locally:
 python3 -m http.server 8080
 ```
 
+## Deploy to GitHub Pages
+1. Create a GitHub repository and push this project to the repository root.
+2. In the repository, open **Settings > Pages**.
+3. Under **Build and deployment**, select **GitHub Actions** as the source.
+4. Push to `main` (or `master`) to trigger the included workflow.
+
+The included workflow publishes the repository contents to GitHub Pages automatically.
+No build command or dependency installation is required.
+
 ## Branding
 - Primary: #000000 / #FFFFFF / #F5F5F5 / #1E1E1E
 - Accent: Deep Crimson #B11226
